@@ -35,6 +35,8 @@
 
 `refactor` : 리펙토링할 경우 사용
 
+`undefined` : 우선순위가 정의되지 않은 기능에 대해서 작업 시
+
 
 ## *Git branch Flow*
 
