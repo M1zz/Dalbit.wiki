@@ -251,6 +251,34 @@ labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을
       let URLString: String?
     ```
 
+### 개념적 네이밍
+
+- View, ViewModel에 해당하는 개념은 끝에 View, ViewModel을 붙인다.
+
+    ```swift
+    ex)
+    class SoundViewModel
+    class SettingView
+    ```
+
+- Model에 해당하는 개념은 Model을 붙이지 않고, 개념 그대로를 이름으로 사용한다.
+
+    ```swift
+    ex)
+    struct Sound
+    struct PlayList
+    ```
+
+- Singleton 객체는 Manager, Controller, Service 중 하나를 붙인다.
+
+    ```swift
+    ex)
+    enum NetworkManager
+    struct AppController
+    struct BackgroundSoundController
+    class NotificationService
+    ```
+
 ## *클로저*
 
 
