@@ -30,10 +30,13 @@ Code Convention에 따라 작성되었습니다.
 <img width="430" alt="Finder" src="https://user-images.githubusercontent.com/47404421/180824900-409eb16f-5644-4ddf-a235-e03703e1bf58.png">
 
 4. Xcode를 완전히 종료한 뒤 다시 실행한다.
+
 Xcode 오른쪽 마우스(트릭패드-두 손가락 클릭) -> 종료
+
 <img width="330" alt="Xcode Exit" src="https://user-images.githubusercontent.com/47404421/180822695-8908f3e3-c3f5-40e8-b403-0b99082e6028.png">
 
 5. Xcode를 실행하여 Snippets이 적용되었는지 확인한다.
+
 <img width="732" alt="Complete" src="https://user-images.githubusercontent.com/47404421/180823016-ce7ea426-cff0-4d35-a4bb-5d7a3b2e08d9.png">
 
 
