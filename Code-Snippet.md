@@ -1,4 +1,4 @@
-### Code Snippet이란?
+# Code Snippet이란?
 Code snippets are templates that make it easier to enter repeating code patterns, such as loops or conditional-statements.
 
 출처: [Visual Studio Code](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
@@ -9,7 +9,7 @@ Code Convention에 따라 작성되었습니다.
 
 각 MARK의 의도는 링크된 [Code Convention@Mark](https://github.com/M1zz/RelaxOn/wiki/Code-Convention#mark)를 참고해주세요.
 
-## 적용방법
+# 적용방법
 1. [CodeSnippets](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/moonjs0113/git/tree/main/CodeSnippets) 을 다운받고, 압축을 푼다.
 <img width="287" alt="Code Snippets Source" src="https://user-images.githubusercontent.com/47404421/180822382-8a7db244-edcf-470e-8500-8c469ce9e8bd.png">
 
@@ -39,6 +39,15 @@ Xcode 오른쪽 마우스(트릭패드-두 손가락 클릭) -> 종료
 
 <img width="732" alt="Complete" src="https://user-images.githubusercontent.com/47404421/180823016-ce7ea426-cff0-4d35-a4bb-5d7a3b2e08d9.png">
 
+# 사용법
+
+Snippet의 Completion은 자동완성 키워드 이다.
+
+각 Snippet의 Completion를 확인하고, 자유롭게 변경하여 사용한다.
+
+<img width="493" alt="Completion" src="https://user-images.githubusercontent.com/47404421/180825559-3fee5179-3ab5-4f7a-8e71-3e4e1b61a8ed.png">
+
+# Code Snippet Sample
 
 ## SwiftUI
 ```
