@@ -51,3 +51,17 @@ develop : 개인 feature branch로부터 squash merge를 받는 branch
 feature : feature 관련된 브랜치는 이름/feature이름으로 생성
 
 labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을 추가해보는 branch, main branch와 동기화
+
+# Git NickName
+
+![스크린샷 2022-07-06 오후 9.24.27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2ad2a3c8-39f4-469e-8e0c-d787c0432f40/스크린샷_2022-07-06_오후_9.24.27.png)
+
+![스크린샷 2022-07-06 오후 9.24.37.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1a0e570e-b69a-4598-8b9d-ea6937e124f0/스크린샷_2022-07-06_오후_9.24.37.png)
+
+Edit profile → Name 을 Academy에서 사용하는 NickName으로 바꿔주세요!
+
+- 터미널 상에서 바꾸는 방법
+    - git config [[user.name](http://user.name/)](http://user.name) ( 닉네임 확인 )
+    - git config —global [[user.name](http://user.name/)](http://user.name) 바꿀 닉네임 ( 닉네임 변경 )
+        
+        ![스크린샷 2022-07-06 오후 9.42.51.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b5d1db18-194f-43f2-ba49-b065ebff5825/스크린샷_2022-07-06_오후_9.42.51.png)
