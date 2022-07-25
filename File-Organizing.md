@@ -1,4 +1,6 @@
 New File 추가 및 프로젝트 구조 Refactoring 시에 참고하는 Guide
+** 주석을 참고하세요! **
+
 ``` shell
 Relax On
 ├── App                       : 앱의 설정과 관련있는 파일, ex. info.plist, Launch Screen, RelaxOnApp 등
