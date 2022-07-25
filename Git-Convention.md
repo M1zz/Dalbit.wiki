@@ -39,6 +39,73 @@
 # *Issue*
 하나의 Task는 하나의 Issue로 대응
 
+## Issue Template
+
+### prepare
+
+- 레퍼런스
+- 리서치 기간
+- 담당자: Assignees
+
+### Feature
+
+- 제목
+- 내용
+- 구현할 기능
+    - prepare Issue#No (optional)
+- 연결될 페이지
+- 우선순위 (칸반에서 중요도)
+- 예상 작업 시간 + 2일 ( 3일을 생각했다면 5일 )
+- 실제 작업 시간 ( 빈칸으로 비워두고 PR전에 작성 ) (default: Empty)
+- 담당자: Assignees
+
+### Question & Help
+
+- 질문
+    - prepare Issue#No (optional)
+- 시도해본 내용 or 찾아본 래퍼런스
+- 관련된 파일 또는 페이지
+- 담당자: Assignees
+
+### Bug
+
+- 빌드 기기( 시뮬레이터 or 디바이스 종류, iOS 버전)
+- Xcode Version
+- 페이지
+- 사용된 인터랙션 ( Bug flow )
+
+### Fix & Hotfix
+
+- bug Issue#No (optional)
+- 현재 내용
+- fix 되어야할 내용
+    - prepare Issue#No (optional)
+- 예상 작업 시간 + 2일 ( 3일을 생각했다면 5일 )
+- 실제 작업 시간 ( 빈칸으로 비워두고 PR전에 작성 ) (default: Empty)
+
+### Undefined
+
+- 제목
+- 내용
+- 구현할 기능
+    - prepare Issue#No (optional)
+- 연결될 페이지
+
+### Refactor
+
+- 제목
+- 내용
+- 하는 이유
+- 예상 작업 시간 + 2일 ( 3일을 생각했다면 5일 )
+- 실제작업시간 (작업 완료 후 작성)
+
+# Pull Request Template
+
+- 작업 내용
+- 기타사항(etc)
+- 연결된(닫힐 Issue)
+- 간략한 Issue의 내용
+- 관련 사진(optional)
 
 # *Git branch Flow*
 
