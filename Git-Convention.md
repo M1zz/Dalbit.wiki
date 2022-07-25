@@ -1,5 +1,4 @@
-# **Git Convention**
-## *Commit Message*
+# *Commit Message*
 
 [label] issue_num : commit message
 
@@ -11,7 +10,7 @@
 
  '#' number : 이슈 번호
 
-## *Label*
+# *Label*
 
 `bug` : 버그 발생 시
 
@@ -37,8 +36,11 @@
 
 `undefined` : 우선순위가 정의되지 않은 기능에 대해서 작업 시
 
+# *Issue*
+하나의 Task는 하나의 Issue로 대응
 
-## *Git branch Flow*
+
+# *Git branch Flow*
 
 main : release로부터 squash merge를 받는 branch
 
