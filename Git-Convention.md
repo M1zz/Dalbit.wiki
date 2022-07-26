@@ -129,8 +129,8 @@ labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을
 Edit profile → Name 을 Academy에서 사용하는 NickName으로 바꿔주세요!
 
 - 터미널 상에서 바꾸는 방법
-    - git config [[user.name](http://user.name/)](http://user.name) ( 닉네임 확인 )
-    - git config —global [[user.name](http://user.name/)](http://user.name) 바꿀 닉네임 ( 닉네임 변경 )
+    - `git config user.name` ( 닉네임 확인 )
+    - `git config —global user.name {바꿀 닉네임}` ( 닉네임 변경 )
         
        <img width="555" alt="스크린샷 2022-07-06 오후 9 42 51" src="https://user-images.githubusercontent.com/47404421/180957738-df1230af-c4fc-45fa-b78e-98a00803d136.png">
  
