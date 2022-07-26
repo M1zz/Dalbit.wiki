@@ -1,5 +1,5 @@
 # Page Index
-- [Code Convention](https://github.com/M1zz/RelaxOn/wiki/Code-Convention)
-- [Git Convention](https://github.com/M1zz/RelaxOn/wiki/Git-Convention)
-- [File Organizing](https://github.com/M1zz/RelaxOn/wiki/File-Organizing)
-- [Code Snippets](https://github.com/M1zz/RelaxOn/wiki/Code-Snippet)
+- [Code Convention](https://github.com/M1zz/RelaxOn/wiki/Code-Convention): 코드에 대한 Convetion 입니다.
+- [Git Convention](https://github.com/M1zz/RelaxOn/wiki/Git-Convention): Git 관리에 대한 Convetion 입니다.
+- [File Organizing](https://github.com/M1zz/RelaxOn/wiki/File-Organizing): 프로젝트 구조 및 파일 관리에 대한 Convention입니다.
+- [Code Snippets](https://github.com/M1zz/RelaxOn/wiki/Code-Snippet): Xcode Code Snippet에 대한 가이드입니다.
