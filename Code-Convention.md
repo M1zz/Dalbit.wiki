@@ -222,7 +222,38 @@
     class NotificationService
     ```
 
-## *클로저*
+## *클래스와 구조체*
+
+- 클래스와 구조체 내부에서는 `self`를 명시적으로 사용합니다.
+- 내장 라이브러리가 존재한다면, 불필요한 초기화 함수를 재구성 하지 않습니다.
+
+```swift
+let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
+```
+
+## *타입*
+
+
+- `Array<T>`와 `Dictionary<T: U>` 보다는 `[T]`, `[T: U]`를 사용합니다.
+    
+    ```swift
+    // 좋은 예:
+    var messages: [String]?
+    var names: [Int: String]?
+    
+    // 나쁜 예:
+    var messages: Array<String>?
+    var names: Dictionary<Int, String>?
+    ```
+    
+- `Int`, `Float`, `String`, `Bool` 타입은 변수/상수 선언 시, 명시하지 않습니다.
+    
+    ```swift
+    var isShowAnyView = false
+    var referenceCount = 0
+    ```
+    
+# 클로저
 
 - 파라미터와 리턴 타입이 없는 Closure 정의시에는 `() -> Void`를 사용합니다.
     
@@ -272,7 +303,8 @@
     ```
 
 - Closure 호출시 또 다른 유일한 Closure를 마지막 파라미터로 받는 경우(후행 클로저), 파라미터 이름을 생략합니다.
-**좋은 예:**
+
+    **좋은 예:**
     
     ```swift
     UIView.animate(withDuration: 0.5) {
@@ -300,43 +332,8 @@
     
     }
     ```
-    
-
-## *클래스와 구조체*
-
-
-- 클래스와 구조체 내부에서는 `self`를 명시적으로 사용합니다.
-- 내장 라이브러리가 존재한다면, 불필요한 초기화 함수를 재구성 하지 않습니다.
-
-```swift
-let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
-```
-
-## *타입*
-
-
-- `Array<T>`와 `Dictionary<T: U>` 보다는 `[T]`, `[T: U]`를 사용합니다.
-    
-    ```swift
-    // 좋은 예:
-    var messages: [String]?
-    var names: [Int: String]?
-    
-    // 나쁜 예:
-    var messages: Array<String>?
-    var names: Dictionary<Int, String>?
-    ```
-    
-- `Int`, `Float`, `String`, `Bool` 타입은 변수/상수 선언 시, 명시하지 않습니다.
-    
-    ```swift
-    var isShowAnyView = false
-    var referenceCount = 0
-    ```
-    
 
 # **주석**
-
 
 - 한줄 주석
     
