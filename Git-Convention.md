@@ -115,7 +115,7 @@ release : develop으로부터 스프린트 단위로 merge를 받는 branch
 
 develop : 개인 feature branch로부터 squash merge를 받는 branch
 
-feature : feature 관련된 브랜치는 이름/feature이름으로 생성
+feature : feature 관련된 브랜치는 닉네임/feature이름으로 생성
 
 labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을 추가해보는 branch, main branch와 동기화
 
