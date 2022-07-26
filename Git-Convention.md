@@ -16,7 +16,7 @@
 
 `conflict` : Pull Reqeust 생성 후 Conflict로 Auto Merge가 진행될 수 없을 시
 
-`documentation` : [README.md](http://readme.md/), Git Template, commit message에 사용 시, ‘docs’로 축약
+`documentation` : [README.md](https://github.com/M1zz/RelaxOn/blob/main/README.md), Git Template, commit message에 사용 시, ‘docs’로 축약
 
 `feature` : 새로운 기능 구현
 
