@@ -121,9 +121,9 @@ labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을
 
 # Git NickName
 
-![스크린샷 2022-07-06 오후 9.24.27.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2ad2a3c8-39f4-469e-8e0c-d787c0432f40/스크린샷_2022-07-06_오후_9.24.27.png)
-
-![스크린샷 2022-07-06 오후 9.24.37.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1a0e570e-b69a-4598-8b9d-ea6937e124f0/스크린샷_2022-07-06_오후_9.24.37.png)
+<img width="284" alt="스크린샷 2022-07-06 오후 9 24 27" src="https://user-images.githubusercontent.com/47404421/180957681-53600998-baac-45d7-bb86-fd3ffbda236b.png">
+<br>
+<img width="282" alt="스크린샷 2022-07-06 오후 9 24 37" src="https://user-images.githubusercontent.com/47404421/180957700-2e5bc09c-290d-4e5a-9f10-d02f2e090309.png">
 
 Edit profile → Name 을 Academy에서 사용하는 NickName으로 바꿔주세요!
 
@@ -131,4 +131,5 @@ Edit profile → Name 을 Academy에서 사용하는 NickName으로 바꿔주세
     - git config [[user.name](http://user.name/)](http://user.name) ( 닉네임 확인 )
     - git config —global [[user.name](http://user.name/)](http://user.name) 바꿀 닉네임 ( 닉네임 변경 )
         
-        ![스크린샷 2022-07-06 오후 9.42.51.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b5d1db18-194f-43f2-ba49-b065ebff5825/스크린샷_2022-07-06_오후_9.42.51.png)
+       <img width="555" alt="스크린샷 2022-07-06 오후 9 42 51" src="https://user-images.githubusercontent.com/47404421/180957738-df1230af-c4fc-45fa-b78e-98a00803d136.png">
+ 
