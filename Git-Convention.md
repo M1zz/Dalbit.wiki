@@ -113,9 +113,10 @@ main : release로부터 squash merge를 받는 branch
 
 release : develop으로부터 스프린트 단위로 merge를 받는 branch
 
-develop : 개인 feature branch로부터 squash merge를 받는 branch
+develop : feature branch로부터 squash merge를 받는 branch
 
-feature : feature 관련된 브랜치는 닉네임/feature이름으로 생성
+feature : 개인이 작업하는 branch, feature 관련된 브랜치는 닉네임/feature이름으로 생성
+ex. Rey/GitAction, Rey/StudioViewImageResizing
 
 labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을 추가해보는 branch, main branch와 동기화
 
