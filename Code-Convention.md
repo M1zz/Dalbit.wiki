@@ -61,7 +61,7 @@
       return
     }
     ```
-    
+
 
 ## *최대 줄 길이*
 
@@ -224,14 +224,44 @@
 
 ## *클로저*
 
-
 - 파라미터와 리턴 타입이 없는 Closure 정의시에는 `() -> Void`를 사용합니다.
     
     ```swift
     let completionBlock: (() -> Void)?
     ```
-    
 
+- Closure 정의시 개행하여 코드 블럭을 작성합니다.
+
+    좋은 예
+
+    ```swift
+    intArray.map {
+        $0 * 2
+    }
+    ```
+
+    나쁜예
+
+    ```swift
+    intArray.map { $0 * 2 }
+    ```
+
+- Closure 인자 작성 시, 가능한 경우 타입 정의를 생략합니다.
+    
+    ```swift
+    intArray.map {
+      $0 * 2
+    }
+    ```
+
+    - Closure 인자 작성 시, 코드블럭이 2줄 이상인 경우 반드시 파라미터 라벨을 사용합니다.
+    
+        ```swift
+        intArray.map { intValue in
+            let isOdd = (intValue % 2 == 1)
+            return isOdd
+        }
+        ```
 
 - Closure 정의시 파라미터에는 괄호를 사용하지 않습니다.
     
@@ -240,19 +270,6 @@
       // doSomething()
     }
     ```
-    
-
-  
-
-- Closure 인자 작성 시, 가능한 경우 타입 정의를 생략합니다.
-    
-    ```swift
-    ...,
-    completion: { finished in
-      // doSomething()
-    }
-    ```
-    
 
 - Closure 호출시 또 다른 유일한 Closure를 마지막 파라미터로 받는 경우(후행 클로저), 파라미터 이름을 생략합니다.
 **좋은 예:**
