@@ -62,6 +62,37 @@
     }
     ```
 
+- 인자가 없는 함수의 연속적 호출은 개행을 하지 않는다.
+
+    ``` swift
+    someThing.firstFunc().secondFunc().End()
+    ```
+    
+    *단, SwiftUI View의 Modifier는 예외를 둔다.*
+
+        ``` swift
+        Text("This is Text")
+            .bold()
+            .padding()
+        ```
+
+- 인자가 있는 함수의 호출과 후행 클로저가 있는 경우엔 개행을 한다.
+    *단, 첫번째 호출되는 코드에 대해서는 예외를 둔다.*
+
+    ``` swift
+    // ex. 1
+    someThing.singleFunc(with: parameter)
+        .secondFunc(with: someValue)
+        .End(to: endValue)
+
+    // ex. 2
+    someThing.map {
+        $0 * 2
+    }
+    .reduce(0) { result, intValue in 
+        result + intValue
+    }
+    ```
 
 ## *최대 줄 길이*
 
@@ -285,7 +316,7 @@ let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
     }
     ```
 
-    - Closure 인자 작성 시, 코드블럭이 2줄 이상인 경우 반드시 파라미터 라벨을 사용합니다.
+    - 인자 라벨의 정의는 필수가 아닌 권장사항이지만, Closure 내의 코드블럭이 2줄 이상인 경우 반드시 라벨을 사용합니다.
     
         ```swift
         intArray.map { intValue in
