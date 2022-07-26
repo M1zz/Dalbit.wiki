@@ -464,9 +464,10 @@ let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
     extension MyViewController: UITableViewDelegate {
       // ...
     }
+    ```
     
     **나쁜 예**
-    ```
+    ``` swift
     final class MyViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
       // ...
     }
