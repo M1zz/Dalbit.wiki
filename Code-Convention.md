@@ -94,6 +94,13 @@
     }
     ```
 
+- `self`, `Self` 키워드에는 개행을 하지 않고, 작성합니다.
+
+    ``` swift
+    self.myProperty.setting()
+    Self.self
+    ```
+
 ## *최대 줄 길이*
 
 - 한 줄은 최대 120자를 넘지 않아야 합니다.
