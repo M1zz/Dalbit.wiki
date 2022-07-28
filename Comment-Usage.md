@@ -47,12 +47,27 @@ Pragma 주석은 Xcode의 Navigation Selector와 함께 쓰면 더욱 편리합�
 
 <img width="656" alt="스크린샷 2022-07-28 오전 9 24 03" src="https://user-images.githubusercontent.com/47404421/181394491-584f5b4c-2931-42ba-a302-313d7c5decec.png">
 
-
 - `MARK`: 코드의 가독성을 위해 사용됩니다. 코드 파일에서 네비게이터의 역할을 합니다.
 
-- `TODO`: 해야할 일 들을 적습니다.
+- `TODO`: 해당 부분(라인)에 추가적으로 구현되야할 내용을 적습니다.
+    
+    ``` swift
+    // TODO: 붉은색 로직 구현
+    func touchRedButton() {
+        
+    }
+    ```
 
 - `FIXME`: 수정이 필요한 부분들을 적습니다.
+    
+    예를 들면, 다른 사람이 작업하는 부분에서 수정되어야하는 부분을 발견했을 때 사용할 수 있습니다.
+
+    ``` swift
+    // FIXME: 색상 변경 로직 수정 필요함
+    func touchRedButton() {
+        backgroundColor = .black
+    }
+    ```
 
 - `-`: 구분선을 생성합니다.
 
@@ -63,6 +78,13 @@ Pragma 주석은 Xcode의 Navigation Selector와 함께 쓰면 더욱 편리합�
 - `!!!`: 해당 프로젝트에서는 사용하지 않습니다.
 
 - `???`: 코드 상에 궁금한 점, 풀리지 않는 점을 작성합니다.
+
+    ``` swift
+    // ???: 왜 작동되는지 모르겠음
+    func touchRedButton() {
+        backgroundColor = .someColor
+    }
+    ```
 
 <img width="274" alt="스크린샷 2022-07-28 오전 9 07 31" src="https://user-images.githubusercontent.com/47404421/181393041-e05e4e6f-b0c3-4c63-9897-724a1be8d32c.png">
 <img width="238" alt="스크린샷 2022-07-28 오전 9 10 06" src="https://user-images.githubusercontent.com/47404421/181393264-cc14c38f-2b4b-4550-8aa8-dc0fd50b72d1.png">
