@@ -371,6 +371,27 @@ let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
     }
     ```
 
+## ViewBuilder
+
+- ViewBuilder의 이름은 대문자로 시작합니다.
+- 하나의 View안에서 사용되는 ViewBuilder라면 같은 파일 안에서 extension을 사용하고, MARK를 남깁니다.
+ 
+    ```
+    struct SomeView: View {
+        // Code
+    }
+
+    // MARK: - ViewBuilder
+    extension SomeView {
+        @ViewBuilder
+        func BuildView() -> some View { // 대문자로 시작
+            // Code
+        }
+    }
+    ```
+
+- 여러 View에서 사용되는 ViewBuilder라면 ViewBuilder가 아닌 View로 정의하여 파일을 분리합니다.
+
 # *프로그래밍 권장사항*
 
 - 상수를 정의할 때에는 `enum`를 만들어 비슷한 상수끼리 모아둡니다. 재사용성과 유지보수 측면에서 큰 향상을 가져옵니다. `struct` 대신 `enum`을 사용하는 이유는, 생성자가 제공되지 않는 자료형을 사용하기 위해서입니다.
