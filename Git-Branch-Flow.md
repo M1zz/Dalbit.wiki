@@ -1,4 +1,4 @@
-# *Git branch Flow*
+# *Git branch*
 
 main : release로부터 squash merge를 받는 branch
 
@@ -9,6 +9,15 @@ develop : feature branch로부터 squash merge를 받는 branch
 feature : 개인이 작업하는 branch
 
 labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을 추가해보는 branch, main branch와 동기화
+
+## Create Branch
+
+### 현재 진행중인 스프린트에 포함되는 작업일 때
+- **release** 브랜치로부터 새로운 브랜치를 생성한다.
+- 
+
+### 현재 진행중인 스프린트에 포함되지 않는 작업일 때
+- **develop** 브랜치로부터 새로운 브랜치를 생성한다.
 
 ## Git Branch Name
 ```
