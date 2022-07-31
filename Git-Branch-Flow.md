@@ -1,23 +1,22 @@
 # *Git branch*
 
-main : release로부터 squash merge를 받는 branch
+## 현재 보호받고 있는 브랜치
 
-release : develop으로부터 스프린트 단위로 merge를 받는 branch
+### main
 
-develop : feature branch로부터 squash merge를 받는 branch
+- 출시
+- Hotfix
 
-feature : 개인이 작업하는 branch
+### develop
 
-labs: 실험실 브랜치 주요 feature가 아닌 실험이 되는 기능들을 추가해보는 branch, main branch와 동기화
+- 지금까지 개발 내역
+- 버그 수정
+- 현재 진행중인 스프린트에 포함되지 않는 작업을 할 때, develop 브랜치로부터 새로운 브랜치를 생성한다.
 
-## Create Branch
+### release
 
-### 현재 진행중인 스프린트에 포함되는 작업일 때
-- **release** 브랜치로부터 새로운 브랜치를 생성한다.
-- 
-
-### 현재 진행중인 스프린트에 포함되지 않는 작업일 때
-- **develop** 브랜치로부터 새로운 브랜치를 생성한다.
+- 스프린트 작업
+- 현재 진행중인 스프린트에 포함되는 작업을 할 때, release 브랜치로부터 새로운 브랜치를 생성한다.
 
 ## Git Branch Name
 ```
