@@ -321,20 +321,27 @@ let frame = CGRect(x: 0, y: 0, width: 100, height: 100)
     let completionBlock: (() -> Void)?
     ```
 
-- Closure 정의시 개행하여 코드 블럭을 작성합니다.
+- Closure 작성 시 줄 수에 따라 개행하여 코드 블럭을 작성합니다.
+    
+    - 1줄 표현식의 경우, 선택적으로 개행하여 작성합니다.
 
-    좋은 예
+        단, 클로져 인자 라벨은 줄 수에 포함하지 않습니다.
+
+    ```swift
+    oneLineIntArray.map {
+        $0 * 2
+    }
+    oneLineIntArray.map { $0 * 2 }
+    oneLineIntArray.map { age in age * 2 }
+    ```
+
+    - 2줄 이상의 표현식의 경우, 반드시 개행하여 작성합니다.
 
     ```swift
     intArray.map {
-        $0 * 2
+        let age = $0 * 2
+        return Person(age: age)
     }
-    ```
-
-    나쁜예
-
-    ```swift
-    intArray.map { $0 * 2 }
     ```
 
 - Closure 인자 작성 시, 가능한 경우 타입 정의를 생략합니다.
